@@ -1,0 +1,27 @@
+# OS artifacts
+*.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+*.env
+
+# Node artifacts
+node_modules/
+dist/
+.build/
+.vite/
+
+# Python uploads and model caches
+Backend/uploads/
+
+# Editor backups
+*.swp
+*.swo
+.idea/
+.vscode/

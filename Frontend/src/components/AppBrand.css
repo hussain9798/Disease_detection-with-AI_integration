@@ -1,0 +1,25 @@
+.app-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-brand:hover .app-brand-name {
+  color: var(--accent);
+}
+
+.app-brand-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.app-brand-name {
+  font-size: 1.05rem;
+  transition: color 0.15s;
+}
